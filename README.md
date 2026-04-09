@@ -1,4 +1,4 @@
-# Banking_Queue_DS_Assignment1
+# Banking_Queue_DS
 Code Summary
 This program is a discrete-event simulation designed to model and compare two
 di􀆯erent customer queuing systems in a bank. The primary goal is to determine which
